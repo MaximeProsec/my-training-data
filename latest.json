@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-05T23:23:15.713264",
+    "last_updated": "2026-12-06T04:04:57.237520",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.109"
@@ -100,7 +100,17 @@
     "years_on_platform": 1
   },
   "athlete_notes": null,
-  "alerts": [],
+  "alerts": [
+    {
+      "metric": "race_taper",
+      "value": 14,
+      "severity": "info",
+      "threshold": "RACE_A within 8-14 days",
+      "context": "RACE_A 'Hyrox Gent Doubles' in 14 days. Begin volume reduction (target 41-60% over 2 weeks). Maintain intensity. CTL should peak now or within the next few days.",
+      "persistence_days": null,
+      "tier": 1
+    }
+  ],
   "readiness_decision": {
     "recommendation": "go",
     "priority": 3,
@@ -133,7 +143,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 29.8
+        "value": 29.5
       }
     },
     "signal_summary": {
@@ -143,20 +153,20 @@
       "unavailable": 4
     },
     "phase_context": {
-      "phase": "Base",
+      "phase": "Taper",
       "phase_week": 1,
-      "amber_threshold": 2,
-      "modifier_applied": "default"
+      "amber_threshold": 1,
+      "modifier_applied": "taper_tightened"
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 2 green, 0 amber (threshold 2), 0 red. Note: 4 signals unavailable \u2014 limited data.",
+    "reason": "P3 green light. 2 green, 0 amber (threshold 1), 0 red. Note: 4 signals unavailable \u2014 limited data.",
     "alarm_refs": []
   },
   "history": {
     "available": true,
     "last_generated": "2026-09-21",
-    "age_days": 75,
+    "age_days": 76,
     "total_months": 35,
     "history_confidence": "high"
   },
@@ -169,17 +179,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 33.68,
-      "atl": 3.92,
-      "tsb": 29.76,
-      "ramp_rate": -6.11,
+      "ctl": 32.89,
+      "atl": 3.4,
+      "tsb": 29.49,
+      "ramp_rate": -5.97,
       "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
-      "eftp": 259.6,
-      "w_prime": 21592,
+      "eftp": 259.3,
+      "w_prime": 21570,
       "w_prime_kj": 21.6,
-      "p_max": 998,
+      "p_max": 997,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -255,7 +265,7 @@
     "hrv_baseline_7d": null,
     "rhr_baseline_7d": null,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 51.5,
+    "rhr_baseline_28d": 51.4,
     "latest_hrv": null,
     "latest_rhr": null,
     "acwr": 0.0,
@@ -271,7 +281,7 @@
     "stress_tolerance": null,
     "load_recovery_ratio": null,
     "tss_7d_total": 0,
-    "tss_28d_total": 520.0,
+    "tss_28d_total": 483.0,
     "zone_distribution_7d": {
       "z1_hours": 0.0,
       "z2_hours": 0.0,
@@ -301,12 +311,12 @@
     },
     "seiler_tid_7d_primary": null,
     "seiler_tid_28d": {
-      "z1_seconds": 20698,
-      "z2_seconds": 8764,
-      "z3_seconds": 3947,
-      "z1_pct": 62.0,
-      "z2_pct": 26.2,
-      "z3_pct": 11.8,
+      "z1_seconds": 17359,
+      "z2_seconds": 8436,
+      "z3_seconds": 3928,
+      "z1_pct": 58.4,
+      "z2_pct": 28.4,
+      "z3_pct": 13.2,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "mixed"
@@ -353,12 +363,12 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-08",
-          "end": "2026-12-05"
+          "start": "2026-11-09",
+          "end": "2026-12-06"
         },
         "previous_window": {
-          "start": "2026-10-11",
-          "end": "2026-11-07"
+          "start": "2026-10-12",
+          "end": "2026-11-08"
         },
         "anchors": {
           "5s": {
@@ -393,12 +403,12 @@
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-08",
-          "end": "2026-12-05"
+          "start": "2026-11-09",
+          "end": "2026-12-06"
         },
         "previous_window": {
-          "start": "2026-10-11",
-          "end": "2026-11-07"
+          "start": "2026-10-12",
+          "end": "2026-11-08"
         },
         "anchors": {
           "60s": {
@@ -428,42 +438,42 @@
       "sustainability_profile": {
         "window": {
           "days": 42,
-          "start": "2026-10-25",
-          "end": "2026-12-05"
+          "start": "2026-10-26",
+          "end": "2026-12-06"
         },
         "weight_kg": 82.0,
         "weight_source": "wellness_extended",
         "cycling": {
           "anchors": {
             "300s": {
-              "actual_watts": 260,
-              "actual_wpkg": 3.17,
-              "actual_hr": 176,
-              "pct_lthr": 91.2,
+              "actual_watts": 254,
+              "actual_wpkg": 3.1,
+              "actual_hr": 174,
+              "pct_lthr": 90.2,
               "source": "observed_outdoor",
               "coggan_watts": 287,
               "coggan_wpkg": 3.5,
               "cp_model_watts": 343,
               "cp_model_wpkg": 4.18,
-              "model_divergence_pct": -24.2
+              "model_divergence_pct": -25.9
             },
             "600s": {
-              "actual_watts": 243,
-              "actual_wpkg": 2.96,
-              "actual_hr": 170,
-              "pct_lthr": 88.1,
+              "actual_watts": 242,
+              "actual_wpkg": 2.95,
+              "actual_hr": 167,
+              "pct_lthr": 86.5,
               "source": "observed_outdoor",
               "coggan_watts": 263,
               "coggan_wpkg": 3.21,
               "cp_model_watts": 307,
               "cp_model_wpkg": 3.74,
-              "model_divergence_pct": -20.8
+              "model_divergence_pct": -21.2
             },
             "1200s": {
               "actual_watts": 230,
               "actual_wpkg": 2.8,
-              "actual_hr": 166,
-              "pct_lthr": 86.0,
+              "actual_hr": 165,
+              "pct_lthr": 85.5,
               "source": "observed_outdoor",
               "coggan_watts": 252,
               "coggan_wpkg": 3.07,
@@ -474,8 +484,8 @@
             "1800s": {
               "actual_watts": 225,
               "actual_wpkg": 2.74,
-              "actual_hr": 163,
-              "pct_lthr": 84.5,
+              "actual_hr": 162,
+              "pct_lthr": 83.9,
               "source": "observed_outdoor",
               "coggan_watts": 244,
               "coggan_wpkg": 2.98,
@@ -484,8 +494,8 @@
               "model_divergence_pct": -20.5
             },
             "3600s": {
-              "actual_watts": 202,
-              "actual_wpkg": 2.46,
+              "actual_watts": 200,
+              "actual_wpkg": 2.44,
               "actual_hr": 158,
               "pct_lthr": 81.9,
               "source": "observed_outdoor",
@@ -493,7 +503,7 @@
               "coggan_wpkg": 2.84,
               "cp_model_watts": 277,
               "cp_model_wpkg": 3.38,
-              "model_divergence_pct": -27.1
+              "model_divergence_pct": -27.8
             },
             "5400s": {
               "actual_watts": 187,
@@ -522,7 +532,7 @@
           },
           "coverage_ratio": 0.86,
           "ftp_used": 271,
-          "w_prime_used": 21592,
+          "w_prime_used": 21570,
           "ftp_staleness_days": 0,
           "model_trust_note": "CP/W' model (P=CP+W'/t) is primary for durations \u226420min where W' contribution is meaningful. Coggan duration factors (Allen & Coggan, 3rd ed.) are the established reference for \u226560min. 30min is the crossover zone where both apply. model_divergence_pct = (actual - CP_model) / CP_model \u00d7 100. Positive divergence at short durations may indicate strong anaerobic capacity or stale W' value. Indoor MMP is typically 3-5% lower than outdoor (cooling, motivation) \u2014 source flag indicates which environment produced each anchor."
         }
@@ -535,20 +545,22 @@
       "completed_days": 0,
       "matched_days": 0,
       "planned_dates": [
-        "2026-11-29",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-06"
       ],
       "completed_dates": []
     },
     "phase_detection": {
-      "phase": "Base",
+      "phase": "Taper",
       "confidence": "medium",
-      "reason_codes": [],
+      "reason_codes": [
+        "RACE_IMMINENT"
+      ],
       "basis": {
         "stream_1": {
           "ctl_slope": null,
@@ -557,13 +569,13 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 1.93,
+          "planned_tss_delta": 3.87,
           "hard_sessions_planned": 0,
           "current_week_hard_days_completed": 0,
           "current_week_hard_days_total": 0,
-          "race_proximity": 15,
+          "race_proximity": 14,
           "next_week_load": 1.02,
-          "plan_coverage_current_week": 0.67,
+          "plan_coverage_current_week": 0.33,
           "plan_coverage_next_week": 2.33
         },
         "data_quality": "good",
@@ -574,8 +586,10 @@
       "dossier_declared": null,
       "dossier_agreement": null
     },
-    "phase_detected": "Base",
-    "phase_triggers": [],
+    "phase_detected": "Taper",
+    "phase_triggers": [
+      "RACE_IMMINENT"
+    ],
     "seasonal_context": "Off-season / Transition",
     "benchmark_indoor": {
       "current_ftp": 271,
@@ -591,22 +605,22 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 259.6,
-    "w_prime": 21592,
+    "eftp": 259.3,
+    "w_prime": 21570,
     "w_prime_kj": 21.6,
-    "p_max": 998,
+    "p_max": 997,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-05T23:23:15.712400",
+    "calculation_timestamp": "2026-12-06T04:04:57.236435",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
       "activities_7d": 0,
-      "activities_28d": 11,
+      "activities_28d": 10,
       "planned_workouts_7d": 7,
       "ftp_history_days": {
-        "indoor": 220,
-        "outdoor": 220
+        "indoor": 221,
+        "outdoor": 221
       }
     }
   },
@@ -1396,111 +1410,9 @@
       },
       "has_intervals": false,
       "has_dfa": false
-    },
-    {
-      "id": "i207589464",
-      "date": "2026-11-08T14:29:30",
-      "type": "WeightTraining",
-      "name": "Hyrox station strength + technique",
-      "duration_hours": 1.02,
-      "distance_km": 0.0,
-      "tss": 37,
-      "intensity_factor": 60.179176,
-      "avg_power": null,
-      "normalized_power": null,
-      "avg_hr": 138,
-      "max_hr": 182,
-      "avg_cadence": null,
-      "avg_speed": null,
-      "avg_speed_unit": "KPH",
-      "max_speed": null,
-      "max_speed_unit": "KPH",
-      "avg_pace": null,
-      "avg_temp": null,
-      "avg_temp_unit": "C",
-      "weather": null,
-      "humidity": null,
-      "wind_speed": null,
-      "wind_speed_unit": "KMH",
-      "work_kj": null,
-      "calories": 550,
-      "carbs_used": null,
-      "carbs_ingested": null,
-      "variability_index": null,
-      "decoupling": null,
-      "efficiency_factor": null,
-      "hrrc": null,
-      "elevation_m": null,
-      "display": {
-        "distance": {
-          "value": 0.0,
-          "unit": "km"
-        },
-        "elevation": null,
-        "avg_speed": null,
-        "max_speed": null
-      },
-      "feel": null,
-      "rpe": null,
-      "effort_response": null,
-      "zone_distribution": {
-        "hr_zones": {
-          "z1_time": 2922,
-          "z2_time": 417,
-          "z3_time": 328,
-          "z4_time": 19,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
-        }
-      },
-      "has_intervals": false,
-      "has_dfa": false
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-11-29",
-      "weight_kg": null,
-      "display": {
-        "weight": null
-      },
-      "resting_hr": null,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": null,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
     {
       "date": "2026-11-30",
       "weight_kg": null,
@@ -1752,22 +1664,51 @@
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
       "readiness": null
+    },
+    {
+      "date": "2026-12-06",
+      "weight_kg": null,
+      "display": {
+        "weight": null
+      },
+      "resting_hr": null,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": null,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
     }
   ],
   "planned_workouts": [
-    {
-      "id": 157313476,
-      "date": "2026-12-05",
-      "name": "Upper body + core \u2014 maintenance",
-      "type": "WORKOUT",
-      "sport_type": "WeightTraining",
-      "planned_tss": null,
-      "duration_hours": 0.67,
-      "duration_formatted": "40m",
-      "workout_summary": null,
-      "has_terrain": false,
-      "description": "Short upper-body and core maintenance. Moderate loads, 2\u20133 reps in reserve. No dips, no failure, and avoid soreness. Reduce or skip if Friday's peak session leaves significant fatigue.\n- 10m\n- 20m\n- 10m"
-    },
     {
       "id": 157313496,
       "date": "2026-12-06",
@@ -1871,7 +1812,7 @@
       "duration_formatted": "1h3m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "60\u201365 minutes easy conversational running, RPE 3/10. Keep it relaxed and finish fresh; this is not a fitness-building long run.\n- 63m Z1 Pace"
+      "description": "60\u201365 minutes easy conversational running, RPE 3/10. Keep it relaxed and finish fresh; this is not a fitness-building long run.\n- 63m Z1 Pace"
     },
     {
       "id": 157313604,
@@ -1967,12 +1908,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 15,
+    "attempted": 14,
     "success": 0,
     "patternA": 0,
     "patternB": 0,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 15
+    "bail_no_match": 14
   },
   "weekly_summary": {
     "total_training_hours": 0.0,
@@ -1988,7 +1929,7 @@
       "date": "2026-12-20",
       "category": "RACE_A",
       "type": "Other",
-      "days_until": 15,
+      "days_until": 14,
       "moving_time_seconds": null,
       "distance_meters": null,
       "display": {
@@ -2002,7 +1943,7 @@
         "date": "2026-12-20",
         "category": "RACE_A",
         "type": "Other",
-        "days_until": 15,
+        "days_until": 14,
         "moving_time_seconds": null,
         "distance_meters": null,
         "display": {
@@ -2012,7 +1953,11 @@
       }
     ],
     "taper_alert": {
-      "active": false
+      "active": true,
+      "event_name": "Hyrox Gent Doubles",
+      "event_date": "2026-12-20",
+      "days_until": 14,
+      "message": "RACE_A 'Hyrox Gent Doubles' in 14 days. Begin volume reduction (target 41-60% over 2 weeks). Maintain intensity. CTL should peak now or within the next few days."
     },
     "race_week": {
       "active": false
