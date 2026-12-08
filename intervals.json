@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:26:56.925755",
+  "generated_at": "2026-12-08T23:40:02.702579",
   "version": "3.109",
   "script_hash": "7a689a71c78d",
   "scan_hours": 72,
@@ -243,6 +243,125 @@
           "avg_hr": 159,
           "max_hr": 159,
           "avg_cadence": 81.0,
+          "zone": 3
+        }
+      ]
+    },
+    {
+      "activity_id": "i220112440",
+      "date": "2026-12-08",
+      "type": "Run",
+      "name": "Threshold run \u2014 2 \u00d7 10 min",
+      "interval_summary": [
+        "10x 5m19s 151bpm",
+        "1x 6s 158bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "319s@151bpm88rpm",
+          "duration_secs": 320,
+          "avg_hr": 136,
+          "max_hr": 147,
+          "avg_cadence": 86.50944,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "319s@151bpm88rpm",
+          "duration_secs": 327,
+          "avg_hr": 140,
+          "max_hr": 144,
+          "avg_cadence": 87.7156,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "319s@151bpm88rpm",
+          "duration_secs": 329,
+          "avg_hr": 144,
+          "max_hr": 152,
+          "avg_cadence": 87.963524,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "319s@151bpm88rpm",
+          "duration_secs": 318,
+          "avg_hr": 151,
+          "max_hr": 157,
+          "avg_cadence": 87.99056,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "319s@151bpm88rpm",
+          "duration_secs": 319,
+          "avg_hr": 153,
+          "max_hr": 157,
+          "avg_cadence": 88.40439,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "319s@151bpm88rpm",
+          "duration_secs": 310,
+          "avg_hr": 155,
+          "max_hr": 162,
+          "avg_cadence": 88.435486,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "319s@151bpm88rpm",
+          "duration_secs": 314,
+          "avg_hr": 156,
+          "max_hr": 160,
+          "avg_cadence": 87.4172,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "319s@151bpm88rpm",
+          "duration_secs": 319,
+          "avg_hr": 155,
+          "max_hr": 160,
+          "avg_cadence": 86.81505,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "319s@151bpm88rpm",
+          "duration_secs": 315,
+          "avg_hr": 157,
+          "max_hr": 161,
+          "avg_cadence": 87.63809,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "319s@151bpm88rpm",
+          "duration_secs": 316,
+          "avg_hr": 158,
+          "max_hr": 162,
+          "avg_cadence": 87.23418,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "6s@158bpm87rpm",
+          "duration_secs": 6,
+          "avg_hr": 158,
+          "max_hr": 159,
+          "avg_cadence": 87.166664,
+          "zone": 3
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 158,
+          "max_hr": 158,
+          "avg_cadence": 86.0,
           "zone": 3
         }
       ]
