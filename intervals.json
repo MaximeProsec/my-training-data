@@ -1,59 +1,248 @@
 {
-  "generated_at": "2026-12-01T19:59:56.807279",
+  "generated_at": "2026-12-08T01:53:17.576633",
   "version": "3.109",
   "script_hash": "7a689a71c78d",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
     {
-      "activity_id": "i211393992",
-      "date": "2026-11-17",
-      "type": "VirtualRun",
-      "name": "Threshold run \u2014 2 \u00d7 15 min",
+      "activity_id": "i219683802",
+      "date": "2026-12-07",
+      "type": "Run",
+      "name": "Muide - Kerkstraat",
       "interval_summary": [
-        "2x 15m 165bpm"
+        "1x 4m49s 154bpm",
+        "5x 4m14s 185bpm",
+        "1x 10s 157bpm"
       ],
       "intervals": [
         {
-          "type": "RECOVERY",
-          "duration_secs": 360,
-          "avg_hr": 140,
-          "max_hr": 156,
-          "avg_cadence": 82.08451,
-          "zone": 2
-        },
-        {
           "type": "WORK",
-          "label": "900s@165bpm88rpm",
-          "duration_secs": 900,
-          "avg_hr": 160,
+          "label": "289s@154bpm88rpm",
+          "duration_secs": 289,
+          "avg_hr": 154,
           "max_hr": 167,
-          "avg_cadence": 86.96,
+          "avg_cadence": 87.52797,
           "zone": 3
         },
         {
           "type": "RECOVERY",
-          "duration_secs": 180,
-          "avg_hr": 159,
-          "max_hr": 166,
-          "avg_cadence": 83.21667,
-          "zone": 3
+          "duration_secs": 18,
+          "avg_hr": 172,
+          "max_hr": 176,
+          "avg_cadence": 90.111115,
+          "zone": 4
         },
         {
           "type": "WORK",
-          "label": "900s@165bpm88rpm",
-          "duration_secs": 900,
-          "avg_hr": 169,
-          "max_hr": 175,
-          "avg_cadence": 88.09,
+          "label": "254s@185bpm91rpm",
+          "duration_secs": 256,
+          "avg_hr": 182,
+          "max_hr": 185,
+          "avg_cadence": 90.86328,
           "zone": 4
         },
         {
           "type": "RECOVERY",
-          "duration_secs": 307,
+          "duration_secs": 157,
           "avg_hr": 160,
+          "max_hr": 179,
+          "avg_cadence": 86.891716,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "254s@185bpm91rpm",
+          "duration_secs": 255,
+          "avg_hr": 184,
+          "max_hr": 189,
+          "avg_cadence": 90.68235,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 139,
+          "avg_hr": 164,
           "max_hr": 176,
-          "avg_cadence": 80.49512,
+          "avg_cadence": 87.568344,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "254s@185bpm91rpm",
+          "duration_secs": 255,
+          "avg_hr": 185,
+          "max_hr": 188,
+          "avg_cadence": 91.1647,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 150,
+          "avg_hr": 165,
+          "max_hr": 180,
+          "avg_cadence": 87.96,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "254s@185bpm91rpm",
+          "duration_secs": 252,
+          "avg_hr": 184,
+          "max_hr": 189,
+          "avg_cadence": 90.92857,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 148,
+          "avg_hr": 165,
+          "max_hr": 180,
+          "avg_cadence": 87.27027,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "254s@185bpm91rpm",
+          "duration_secs": 253,
+          "avg_hr": 188,
+          "max_hr": 194,
+          "avg_cadence": 90.67984,
+          "zone": 5
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 302,
+          "avg_hr": 160,
+          "max_hr": 182,
+          "avg_cadence": 84.281456,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "10s@157bpm71rpm",
+          "duration_secs": 10,
+          "avg_hr": 157,
+          "max_hr": 158,
+          "avg_cadence": 71.3,
+          "zone": 3
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 158,
+          "max_hr": 158,
+          "avg_cadence": 77.0,
+          "zone": 3
+        }
+      ]
+    },
+    {
+      "activity_id": "i219683826",
+      "date": "2026-12-05",
+      "type": "Run",
+      "name": "Muide - Kerkstraat",
+      "interval_summary": [
+        "9x 4m54s 164bpm",
+        "1x 8s 156bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "294s@164bpm88rpm",
+          "duration_secs": 300,
+          "avg_hr": 149,
+          "max_hr": 156,
+          "avg_cadence": 86.65656,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "294s@164bpm88rpm",
+          "duration_secs": 295,
+          "avg_hr": 158,
+          "max_hr": 162,
+          "avg_cadence": 88.65085,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "294s@164bpm88rpm",
+          "duration_secs": 293,
+          "avg_hr": 160,
+          "max_hr": 164,
+          "avg_cadence": 89.06485,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "294s@164bpm88rpm",
+          "duration_secs": 301,
+          "avg_hr": 161,
+          "max_hr": 165,
+          "avg_cadence": 88.50831,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "294s@164bpm88rpm",
+          "duration_secs": 298,
+          "avg_hr": 162,
+          "max_hr": 166,
+          "avg_cadence": 89.04698,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "294s@164bpm88rpm",
+          "duration_secs": 299,
+          "avg_hr": 166,
+          "max_hr": 172,
+          "avg_cadence": 87.82943,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "294s@164bpm88rpm",
+          "duration_secs": 285,
+          "avg_hr": 175,
+          "max_hr": 181,
+          "avg_cadence": 87.947365,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "294s@164bpm88rpm",
+          "duration_secs": 267,
+          "avg_hr": 180,
+          "max_hr": 187,
+          "avg_cadence": 89.01873,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "294s@164bpm88rpm",
+          "duration_secs": 310,
+          "avg_hr": 166,
+          "max_hr": 187,
+          "avg_cadence": 86.02903,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "8s@156bpm81rpm",
+          "duration_secs": 8,
+          "avg_hr": 156,
+          "max_hr": 159,
+          "avg_cadence": 80.75,
+          "zone": 3
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 159,
+          "max_hr": 159,
+          "avg_cadence": 81.0,
           "zone": 3
         }
       ]
