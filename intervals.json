@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:33:30.649763",
+  "generated_at": "2026-12-15T02:38:39.685477",
   "version": "3.109",
   "script_hash": "7a689a71c78d",
   "scan_hours": 72,
@@ -363,6 +363,382 @@
           "max_hr": 158,
           "avg_cadence": 86.0,
           "zone": 3
+        }
+      ]
+    },
+    {
+      "activity_id": "i222776709",
+      "date": "2026-12-14",
+      "type": "Run",
+      "name": "Muide - Kerkstraat",
+      "interval_summary": [
+        "7x 4m48s 165bpm",
+        "1x 2m27s 183bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "288s@165bpm86rpm",
+          "duration_secs": 321,
+          "avg_hr": 142,
+          "max_hr": 153,
+          "avg_cadence": 82.71698,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "288s@165bpm86rpm",
+          "duration_secs": 300,
+          "avg_hr": 156,
+          "max_hr": 165,
+          "avg_cadence": 85.98,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "288s@165bpm86rpm",
+          "duration_secs": 293,
+          "avg_hr": 162,
+          "max_hr": 166,
+          "avg_cadence": 86.54266,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "288s@165bpm86rpm",
+          "duration_secs": 283,
+          "avg_hr": 168,
+          "max_hr": 174,
+          "avg_cadence": 86.180214,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "288s@165bpm86rpm",
+          "duration_secs": 284,
+          "avg_hr": 170,
+          "max_hr": 176,
+          "avg_cadence": 86.478874,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "288s@165bpm86rpm",
+          "duration_secs": 270,
+          "avg_hr": 176,
+          "max_hr": 181,
+          "avg_cadence": 87.159256,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "288s@165bpm86rpm",
+          "duration_secs": 263,
+          "avg_hr": 182,
+          "max_hr": 184,
+          "avg_cadence": 88.087456,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "147s@183bpm87rpm",
+          "duration_secs": 147,
+          "avg_hr": 183,
+          "max_hr": 185,
+          "avg_cadence": 86.74149,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 184,
+          "max_hr": 184,
+          "avg_cadence": 80.0,
+          "zone": 4
+        }
+      ]
+    },
+    {
+      "activity_id": "i222776945",
+      "date": "2026-12-14",
+      "type": "Ride",
+      "name": "Hijfte - Muide",
+      "interval_summary": [
+        "9x 2m33s 127bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "153s@127bpm",
+          "duration_secs": 152,
+          "avg_hr": 125,
+          "max_hr": 139,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "153s@127bpm",
+          "duration_secs": 155,
+          "avg_hr": 130,
+          "max_hr": 138,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "153s@127bpm",
+          "duration_secs": 153,
+          "avg_hr": 133,
+          "max_hr": 137,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "153s@127bpm",
+          "duration_secs": 155,
+          "avg_hr": 126,
+          "max_hr": 131,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "153s@127bpm",
+          "duration_secs": 148,
+          "avg_hr": 126,
+          "max_hr": 133,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "153s@127bpm",
+          "duration_secs": 157,
+          "avg_hr": 127,
+          "max_hr": 140,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "153s@127bpm",
+          "duration_secs": 144,
+          "avg_hr": 120,
+          "max_hr": 138,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "153s@127bpm",
+          "duration_secs": 154,
+          "avg_hr": 130,
+          "max_hr": 137,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "153s@127bpm",
+          "duration_secs": 162,
+          "avg_hr": 123,
+          "max_hr": 134,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i222776942",
+      "date": "2026-12-14",
+      "type": "Ride",
+      "name": "Optional recovery spin",
+      "interval_summary": [
+        "1x 1m59s 132bpm",
+        "1x 3m23s 132bpm",
+        "7x 1m54s 162bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "119s@132bpm",
+          "duration_secs": 119,
+          "avg_hr": 132,
+          "max_hr": 157,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "203s@132bpm",
+          "duration_secs": 203,
+          "avg_hr": 132,
+          "max_hr": 159,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "114s@162bpm",
+          "duration_secs": 129,
+          "avg_hr": 160,
+          "max_hr": 169,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "114s@162bpm",
+          "duration_secs": 107,
+          "avg_hr": 158,
+          "max_hr": 164,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "114s@162bpm",
+          "duration_secs": 113,
+          "avg_hr": 158,
+          "max_hr": 161,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "114s@162bpm",
+          "duration_secs": 111,
+          "avg_hr": 162,
+          "max_hr": 168,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "114s@162bpm",
+          "duration_secs": 108,
+          "avg_hr": 170,
+          "max_hr": 175,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "114s@162bpm",
+          "duration_secs": 111,
+          "avg_hr": 167,
+          "max_hr": 175,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "114s@162bpm",
+          "duration_secs": 120,
+          "avg_hr": 161,
+          "max_hr": 166,
+          "zone": 2
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 150,
+          "max_hr": 150,
+          "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i222776938",
+      "date": "2026-12-12",
+      "type": "Ride",
+      "name": "Terhand - Muide",
+      "interval_summary": [
+        "10x 2m46s 122bpm",
+        "1x 3m29s 115bpm",
+        "1x 11m58s 100bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "166s@122bpm",
+          "duration_secs": 161,
+          "avg_hr": 137,
+          "max_hr": 153,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "166s@122bpm",
+          "duration_secs": 166,
+          "avg_hr": 118,
+          "max_hr": 134,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "166s@122bpm",
+          "duration_secs": 167,
+          "avg_hr": 117,
+          "max_hr": 128,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "166s@122bpm",
+          "duration_secs": 167,
+          "avg_hr": 128,
+          "max_hr": 136,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "166s@122bpm",
+          "duration_secs": 166,
+          "avg_hr": 123,
+          "max_hr": 142,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "166s@122bpm",
+          "duration_secs": 167,
+          "avg_hr": 114,
+          "max_hr": 124,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "166s@122bpm",
+          "duration_secs": 166,
+          "avg_hr": 121,
+          "max_hr": 133,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "166s@122bpm",
+          "duration_secs": 167,
+          "avg_hr": 115,
+          "max_hr": 125,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "166s@122bpm",
+          "duration_secs": 167,
+          "avg_hr": 122,
+          "max_hr": 133,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "209s@115bpm",
+          "duration_secs": 209,
+          "avg_hr": 115,
+          "max_hr": 128,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "718s@100bpm",
+          "duration_secs": 718,
+          "avg_hr": 100,
+          "max_hr": 140,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "166s@122bpm",
+          "duration_secs": 163,
+          "avg_hr": 122,
+          "max_hr": 142,
+          "zone": 1
         }
       ]
     }
