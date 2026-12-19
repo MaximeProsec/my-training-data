@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-19T12:51:22.121485",
+    "last_updated": "2026-12-19T17:22:42.749988",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.109"
@@ -140,10 +140,10 @@
         "delta_pct": null
       },
       "rhr": {
-        "status": "amber",
-        "value": 57,
-        "baseline_7d": 53.7,
-        "delta_bpm": 3.3
+        "status": "green",
+        "value": 52,
+        "baseline_7d": 52.8,
+        "delta_bpm": -0.8
       },
       "sleep": {
         "status": "unavailable",
@@ -161,8 +161,8 @@
       }
     },
     "signal_summary": {
-      "green": 0,
-      "amber": 2,
+      "green": 1,
+      "amber": 1,
       "red": 0,
       "unavailable": 3
     },
@@ -274,7 +274,7 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 57,
+      "resting_hr": 52,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null,
@@ -311,11 +311,11 @@
     "recovery_index": null,
     "recovery_index_yesterday": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 53.7,
+    "rhr_baseline_7d": 52.8,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 55.9,
+    "rhr_baseline_28d": 55.5,
     "latest_hrv": null,
-    "latest_rhr": 57,
+    "latest_rhr": 52,
     "acwr": 1.34,
     "acwr_interpretation": "caution",
     "monotony": 0.58,
@@ -654,7 +654,7 @@
     "p_max": 987,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 54.90981,
-    "calculation_timestamp": "2026-12-19T12:51:22.120395",
+    "calculation_timestamp": "2026-12-19T17:22:42.749049",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 6,
@@ -3288,9 +3288,9 @@
       "display": {
         "weight": null
       },
-      "resting_hr": 57,
+      "resting_hr": 52,
       "hrv_rmssd": null,
-      "hrv_sdnn": 76.72436,
+      "hrv_sdnn": 75.95715,
       "sleep_hours": null,
       "sleep_formatted": null,
       "sleep_quality": null,
@@ -4121,7 +4121,7 @@
     "total_tss": 184,
     "activities_count": 6,
     "avg_hrv": null,
-    "avg_resting_hr": 53.7
+    "avg_resting_hr": 52.8
   },
   "race_calendar": {
     "next_race": {
