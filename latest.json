@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-27T16:06:57.241564",
+    "last_updated": "2026-12-27T20:36:45.349981",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.109"
@@ -123,9 +123,9 @@
       },
       "rhr": {
         "status": "green",
-        "value": 52,
-        "baseline_7d": 51.4,
-        "delta_bpm": 0.6
+        "value": 51,
+        "baseline_7d": 51.3,
+        "delta_bpm": -0.3
       },
       "sleep": {
         "status": "unavailable",
@@ -251,7 +251,7 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 52,
+      "resting_hr": 51,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null,
@@ -288,11 +288,11 @@
     "recovery_index": null,
     "recovery_index_yesterday": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 51.4,
+    "rhr_baseline_7d": 51.3,
     "hrv_baseline_28d": null,
     "rhr_baseline_28d": 53.9,
     "latest_hrv": null,
-    "latest_rhr": 52,
+    "latest_rhr": 51,
     "acwr": 0.83,
     "acwr_interpretation": "optimal",
     "monotony": 0.83,
@@ -542,7 +542,7 @@
     "p_max": 983,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 55.202984,
-    "calculation_timestamp": "2026-12-27T16:06:57.240748",
+    "calculation_timestamp": "2026-12-27T20:36:45.348780",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 7,
@@ -4834,9 +4834,9 @@
       "display": {
         "weight": null
       },
-      "resting_hr": 52,
+      "resting_hr": 51,
       "hrv_rmssd": null,
-      "hrv_sdnn": 76.31612,
+      "hrv_sdnn": 75.70122,
       "sleep_hours": null,
       "sleep_formatted": null,
       "sleep_quality": null,
@@ -5758,7 +5758,7 @@
     "total_tss": 182,
     "activities_count": 10,
     "avg_hrv": null,
-    "avg_resting_hr": 51.4
+    "avg_resting_hr": 51.3
   },
   "race_calendar": {
     "next_race": {
