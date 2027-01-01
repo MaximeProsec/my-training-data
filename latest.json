@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2027-01-01T11:54:53.425468",
+    "last_updated": "2027-01-01T19:07:18.005232",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.109"
@@ -123,9 +123,9 @@
       },
       "rhr": {
         "status": "green",
-        "value": 55,
-        "baseline_7d": 53.3,
-        "delta_bpm": 1.7
+        "value": 56,
+        "baseline_7d": 53.4,
+        "delta_bpm": 2.6
       },
       "sleep": {
         "status": "unavailable",
@@ -275,7 +275,7 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 55,
+      "resting_hr": 56,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null,
@@ -312,11 +312,11 @@
     "recovery_index": null,
     "recovery_index_yesterday": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 53.3,
+    "rhr_baseline_7d": 53.4,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 53.9,
+    "rhr_baseline_28d": 54.0,
     "latest_hrv": null,
-    "latest_rhr": 55,
+    "latest_rhr": 56,
     "acwr": 0.51,
     "acwr_interpretation": "undertraining",
     "monotony": 0.51,
@@ -558,7 +558,7 @@
     "p_max": 978,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 55.86,
-    "calculation_timestamp": "2027-01-01T11:54:53.424840",
+    "calculation_timestamp": "2027-01-01T19:07:18.004078",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 7,
@@ -4880,9 +4880,9 @@
       "display": {
         "weight": null
       },
-      "resting_hr": 55,
+      "resting_hr": 56,
       "hrv_rmssd": null,
-      "hrv_sdnn": 68.05158,
+      "hrv_sdnn": 64.70175,
       "sleep_hours": null,
       "sleep_formatted": null,
       "sleep_quality": null,
@@ -4919,17 +4919,18 @@
   ],
   "planned_workouts": [
     {
-      "id": 170460905,
+      "id": 176724795,
       "date": "2027-01-01",
-      "name": "Long aerobic bike",
+      "name": "Z2 aerobic bike",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 43,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h",
+      "planned_tss": 68,
+      "duration_hours": 1.33,
+      "duration_formatted": "1h20m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "- 60m Z2\n\nEndurance ride, steady and controlled."
+      "indoor": true,
+      "description": "70 min aerobic endurance ride. Indoor FTP reference 271 W. Main block 60\u201375% FTP (163\u2013203 W), smooth cadence, no tempo or intervals.\n\n- 10m ramp 50-60%\n- 60m endurance  75%\n- 10m ramp 60-50% (135-162w)"
     },
     {
       "id": 170460907,
@@ -5804,7 +5805,7 @@
     "total_tss": 122,
     "activities_count": 4,
     "avg_hrv": null,
-    "avg_resting_hr": 53.3
+    "avg_resting_hr": 53.4
   },
   "race_calendar": {
     "next_race": {
