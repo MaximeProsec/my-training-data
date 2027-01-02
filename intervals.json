@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:04:16.046961",
+  "generated_at": "2027-01-02T14:24:45.831569",
   "version": "3.109",
   "script_hash": "7a689a71c78d",
   "scan_hours": 72,
@@ -772,6 +772,27 @@
           "max_hr": 172,
           "avg_cadence": 79.91823,
           "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i231343482",
+      "date": "2027-01-02",
+      "type": "VirtualRide",
+      "name": "Z2 aerobic bike",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3609,
+          "avg_power": 192,
+          "max_power": 313,
+          "avg_hr": 151,
+          "max_hr": 175,
+          "avg_cadence": 91.803825,
+          "zone": 2,
+          "training_load": 51.905697,
+          "decoupling": 3.1065402
         }
       ]
     }
